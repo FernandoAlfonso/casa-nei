@@ -16,7 +16,7 @@
         rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
-    <link rel="stylesheet" href="style.css?v=20261105-3bb176">
+    <link rel="stylesheet" href="style.css?v=20261210-c0a435">
     <link rel="modulepreload" href="js/agenda/main.js?v=20261105-133777">
     <link rel="modulepreload" href="js/agenda/api.js?v=20261105-cfb423">
     <link rel="modulepreload" href="js/agenda/store.js?v=20261105-d2a017">
@@ -243,8 +243,40 @@
         </div>
     </footer>
 
+    <!-- Botón Flotante Expandible de Redes Sociales (Speed Dial) -->
+    <div class="social-fab" id="social-fab" data-open="false">
+        <ul class="social-fab__menu" id="social-fab-menu" role="list" aria-hidden="true">
+            <li class="social-fab__item">
+                <a href="https://www.facebook.com/renatoothon.garcia" target="_blank" rel="noopener noreferrer"
+                    class="social-fab__link social-fab__link--facebook" tabindex="-1" aria-label="Facebook">
+                    <span class="social-fab__label">Facebook</span>
+                    <span class="social-fab__icon" aria-hidden="true"><i class="fab fa-facebook-f"></i></span>
+                </a>
+            </li>
+            <li class="social-fab__item">
+                <a href="https://www.instagram.com/casanei_colima/" target="_blank" rel="noopener noreferrer"
+                    class="social-fab__link social-fab__link--instagram" tabindex="-1" aria-label="Instagram">
+                    <span class="social-fab__label">Instagram</span>
+                    <span class="social-fab__icon" aria-hidden="true"><i class="fab fa-instagram"></i></span>
+                </a>
+            </li>
+            <li class="social-fab__item">
+                <a href="https://wa.me/523121064455" target="_blank" rel="noopener noreferrer"
+                    class="social-fab__link social-fab__link--whatsapp" tabindex="-1" aria-label="WhatsApp">
+                    <span class="social-fab__label">WhatsApp</span>
+                    <span class="social-fab__icon" aria-hidden="true"><i class="fab fa-whatsapp"></i></span>
+                </a>
+            </li>
+        </ul>
+        <button type="button" class="social-fab__trigger" id="social-fab-trigger" aria-expanded="false"
+            aria-controls="social-fab-menu" aria-label="Abrir redes sociales">
+            <i class="fas fa-share-nodes social-fab__trigger-icon" aria-hidden="true"></i>
+        </button>
+    </div>
+
     <!-- Script de Navegación y Agenda -->
     <script type="module" src="js/agenda/main.js?v=20261105-133777"></script>
+    <script defer src="js/social-fab.js?v=20261210-7b3907"></script>
 </body>
 
 </html>
